@@ -11,9 +11,9 @@ import { defaultIconProps } from "./icon.ts";
 const props = withDefaults(
   defineProps<{
     status: string;
-    color?: string; // eslint-disable-line vue/require-default-prop
-    size?: number; // eslint-disable-line vue/require-default-prop
-    strokeWidth?: number; // eslint-disable-line vue/require-default-prop
+    color?: string;
+    size?: number;
+    strokeWidth?: number;
   }>(),
   defaultIconProps,
 );
