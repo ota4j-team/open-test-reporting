@@ -10,7 +10,7 @@ plugins {
 node {
     download = providers.gradleProperty("openTestReporting.nodeDownload").map { it.toBoolean() }.orElse(true)
     // renovate: datasource=node-version depName=node versioning=node
-    version = "26.14.0"
+    version = "26.15.0"
     // renovate: datasource=npm depName=npm
     npmVersion = "12.2.3"
     npmInstallCommand = providers.environmentVariable("CI").map { "ci" }.orElse("install")
