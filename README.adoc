@@ -24,6 +24,22 @@ This way, testing frameworks can focus on writing the event-based format; build 
 
 NOTE: Please refer to the appendix for more information about the <<prior-art, motivation behind this project>> and its <<#design-goals, design goals>>.
 
+[#adoption]
+== Adoption
+
+The following testing frameworks can write reports in the <<event-based-format, event-based format>>:
+
+* https://docs.junit.org/current/advanced-topics/junit-platform-reporting.html#open-test-reporting[JUnit] (Java/JVM)
+* https://phpunit.de/[PHPUnit] (PHP) via `--log-otr`
+* https://github.com/DexterMagnific/rut[rut] (Rust)
+
+The following tools can read Open Test Reporting XML files:
+
+* https://github.com/allure-framework/allure3[Allure Report 3]
+* https://github.com/jenkinsci/junit-plugin[Jenkins JUnit Plugin]
+
+TIP: If your project supports Open Test Reporting, please https://github.com/ota4j-team/open-test-reporting/issues/new[open an issue] or submit a pull request to have it listed here.
+
 [#xml-formats]
 == XML format specification
 
