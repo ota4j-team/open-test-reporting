@@ -1,5 +1,5 @@
 plugins {
-    id("org.ajoberstar.git-publish") version "6.0.1"
+    id("org.ajoberstar.git-publish") version "6.0.2"
 }
 
 val schemas = configurations.create("schemas") {
