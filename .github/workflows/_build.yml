@@ -60,7 +60,7 @@ jobs:
     - name: Set up Gradle
       uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
     - name: Run tests in FreeBSD VM
-      uses: vmactions/freebsd-vm@6039daf7922cbb2e6f15e364505b13e777a06c45 # v1.6.2
+      uses: vmactions/freebsd-vm@c988f98e3e04e1964deb98d515dcecb3ab6bee60 # v1.6.3
       with:
         release: "15.0"
         arch: x86_64
